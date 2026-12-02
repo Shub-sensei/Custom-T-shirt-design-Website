@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Create your own premium custom T-shirts and hoodies at Custom Apparel Studio.">
+  <title>CAS — Custom Apparel Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement"><span>COMPLIMENTARY SHIPPING ON ORDERS OVER ₹1,999</span><span class="announcement-dot">✳</span><span>MADE PERSONAL. MADE TO LAST.</span></div>
+  <header class="header" id="top">
+    <a class="brand" href="#home" aria-label="CAS home"><span class="brand-symbol">C<span>.</span></span><span class="brand-name">CUSTOM <small>APPAREL STUDIO</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu"><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav"><a href="#shop">SHOP</a><a href="#studio">DESIGN STUDIO</a><a href="#story">OUR STORY</a><a href="#journal">JOURNAL</a></nav>
+    <div class="header-tools">
+      <button class="header-icon" id="searchToggle" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button>
+      <button class="header-icon account-trigger" id="accountBtn" aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 21c.7-4.1 3.2-6.2 7.5-6.2s6.8 2.1 7.5 6.2"/></svg></button>
+      <button class="bag-trigger" id="cartOpen">BAG <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <div class="search-bar" id="searchBar"><div class="search-inner"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="searchInput" type="search" placeholder="Search T-shirts, hoodies, essentials..."><button id="searchClose">ESC</button></div></div>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image"></div><div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow eyebrow-light"><span></span> THE ART OF BEING ORIGINAL</p>
+        <h1>MADE BY YOU.<br><em>WORN BY YOU.</em></h1>
+        <p class="hero-lede">The pieces you wear should feel like you. Create custom essentials, built around your ideas and made to move with you.</p>
+        <div class="hero-cta"><a class="button button-cream" href="#studio">CREATE YOUR PIECE <span>↗</span></a><a class="underlined-link" href="#shop">DISCOVER THE COLLECTION</a></div>
+        <div class="hero-foot"><span>01 / PERSONAL EXPRESSION</span><span>DESIGNED WITHOUT LIMITS ↓</span></div>
+      </div>
+      <div class="hero-side-note">THE CREATOR<br>COLLECTION — 001</div>
+      <div class="hero-index">CAS / 2026</div>
+    </section>
+
+    <section class="marquee"><div>YOUR IDEA, YOUR CANVAS <b>✳</b> BUILT DIFFERENT <b>✳</b> MADE PERSONAL <b>✳</b> YOUR IDEA, YOUR CANVAS <b>✳</b> BUILT DIFFERENT <b>✳</b></div></section>
+
+    <section class="collection section-wrap" id="shop">
+      <div class="section-top"><div><p class="eyebrow">THE CAS UNIFORM</p><h2>THE EVERYDAY<br><em>ORIGINALS.</em></h2></div><div class="section-aside"><p>Considered fits. Quality fabrics.<br>Room for your imagination.</p><a class="arrow-link" href="#studio">MAKE IT YOURS <span>↗</span></a></div></div>
+      <div class="shop-toolbar"><div class="filter-list" id="filters"><button class="filter-chip active" data-filter="all">ALL PIECES <span>04</span></button><button class="filter-chip" data-filter="tshirt">T-SHIRTS</button><button class="filter-chip" data-filter="hoodie">HOODIES</button></div><div class="sort-control"><span>VIEW</span><button id="sortButton">FEATURED ↕</button></div></div>
+      <div class="product-grid" id="productGrid"></div>
+      <div class="collection-bottom"><span>BUILT FOR YOUR EVERYDAY, MADE FOR YOUR ANYTHING.</span><a href="#studio">DESIGN SOMETHING NEW ↗</a></div>
+    </section>
+
+    <section class="manifesto" id="story">
+      <div class="manifesto-image"></div><div class="manifesto-copy"><p class="eyebrow eyebrow-light">MORE THAN MERCH</p><h2>YOUR STYLE<br>IS YOUR <em>SIGNATURE.</em></h2><p>We believe the best pieces start with a point of view. CAS gives you the canvas, the tools and the freedom to make something that belongs to you.</p><a class="button button-outline-light" href="#how">THE CAS APPROACH <span>↗</span></a><div class="manifesto-number">01 — 03</div></div>
+    </section>
+
+    <section class="studio section-wrap" id="studio">
+      <div class="section-top studio-heading"><div><p class="eyebrow">THE CREATION LAB</p><h2>START WITH A<br><em>BLANK CANVAS.</em></h2></div><div class="section-aside"><p>Make it yours in a few moves.<br>Your design, your rules.</p><span class="studio-live"><i></i> LIVE DESIGN PREVIEW</span></div></div>
+      <div class="studio-shell">
+        <aside class="studio-sidebar">
+          <div class="studio-sidebar-head"><span>DESIGN YOUR PIECE</span><span class="step-count">01 / 03</span></div>
+          <div class="studio-tabs"><button class="studio-tab active" data-tab="garmentPanel">01 PRODUCT</button><button class="studio-tab" data-tab="artPanel">02 ARTWORK</button><button class="studio-tab" data-tab="finishPanel">03 FINISH</button></div>
+          <div class="studio-panel active" id="garmentPanel">
+            <label class="field-label">SELECT YOUR BASE</label><div class="base-options"><button class="base-option selected" data-kind="tshirt"><span class="base-icon tee-icon"></span><b>T-SHIRT</b><small>FROM ₹899</small></button><button class="base-option" data-kind="hoodie"><span class="base-icon hoodie-icon"></span><b>HOODIE</b><small>FROM ₹1,699</small></button></div>
+            <label class="field-label">GARMENT COLOUR</label><div class="color-options" id="colorOptions"><button class="color-dot selected" data-color="#e8e5de" data-name="Oat" style="--swatch:#e8e5de" aria-label="Oat"></button><button class="color-dot" data-color="#171717" data-name="Black" style="--swatch:#171717" aria-label="Black"></button><button class="color-dot" data-color="#85878a" data-name="Stone" style="--swatch:#85878a" aria-label="Stone"></button><button class="color-dot" data-color="#b7a18a" data-name="Sand" style="--swatch:#b7a18a" aria-label="Sand"></button><button class="color-dot" data-color="#31443c" data-name="Forest" style="--swatch:#31443c" aria-label="Forest"></button><button class="color-dot" data-color="#26374b" data-name="Navy" style="--swatch:#26374b" aria-label="Navy"></button></div>
+            <div class="field-row"><label class="field-label" for="garmentSize">SELECT SIZE</label><a href="#sizeGuide" id="sizeGuideLink">SIZE GUIDE ↗</a></div><div class="size-options" id="sizeOptions"><button>S</button><button class="selected">M</button><button>L</button><button>XL</button><button>XXL</button></div>
+          </div>
+          <div class="studio-panel" id="artPanel">
+            <label class="field-label" for="designText">ADD CUSTOM TEXT</label><input class="studio-input" id="designText" maxlength="32" placeholder="Your words go here..."><div class="text-controls"><select id="fontSelect" aria-label="Font style"><option value="Manrope">Modern Sans</option><option value="Georgia">Classic Serif</option><option value="Arial">Clean</option></select><select id="fontSize" aria-label="Text size"><option value="18">Small</option><option value="24" selected>Medium</option><option value="32">Large</option><option value="40">Extra large</option></select></div><button class="studio-action" id="addText">ADD TEXT <span>＋</span></button>
+            <label class="field-label upload-title" for="imageUpload">UPLOAD YOUR ARTWORK</label><label class="upload-box" for="imageUpload"><span class="upload-symbol">↑</span><b>Drop your design here</b><small>or browse files · PNG, JPG, WEBP · 5 MB max</small></label><input type="file" id="imageUpload" accept="image/png,image/jpeg,image/webp">
+            <p class="micro-note">Tip: transparent PNG artwork gives the cleanest print preview.</p>
+          </div>
+          <div class="studio-panel" id="finishPanel">
+            <label class="field-label">PRINT POSITION</label><div class="position-options"><button class="position-option selected" data-position="center">CENTER CHEST</button><button class="position-option" data-position="left">LEFT CHEST</button><button class="position-option" data-position="large">LARGE FRONT</button></div>
+            <label class="field-label">DESIGN COLOUR</label><div class="color-options" id="inkOptions"><button class="color-dot ink-dot selected" data-ink="#171717" style="--swatch:#171717" aria-label="Black ink"></button><button class="color-dot ink-dot" data-ink="#f5f2ea" style="--swatch:#f5f2ea" aria-label="Cream ink"></button><button class="color-dot ink-dot" data-ink="#c4a16c" style="--swatch:#c4a16c" aria-label="Gold ink"></button><button class="color-dot ink-dot" data-ink="#b84c3c" style="--swatch:#b84c3c" aria-label="Rust ink"></button></div>
+            <div class="layer-tools"><span class="field-label">SELECTED LAYER</span><div><button id="bringFront" title="Bring forward">↑</button><button id="sendBack" title="Send backward">↓</button><button id="removeLayer" title="Remove">×</button></div></div>
+            <div class="editor-history"><button id="undoBtn">↶ UNDO</button><button id="redoBtn">↷ REDO</button><button id="clearDesign">CLEAR ALL</button></div>
+          </div>
+          <div class="studio-sidebar-bottom"><div class="studio-price"><span>YOUR PIECE</span><strong id="studioPrice">₹899</strong></div><button class="button button-black full-button" id="addToBag">ADD TO BAG <span>↗</span></button><p>Taxes calculated at checkout. Shipping at next step.</p></div>
+        </aside>
+        <div class="studio-workspace">
+          <div class="workspace-top"><div><span class="workspace-label">CANVAS / FRONT VIEW</span><span class="canvas-status"><i></i> AUTOSAVED LOCALLY</span></div><div class="workspace-tools"><button id="frontView" class="view-button active">FRONT</button><button id="backView" class="view-button">BACK</button><button id="downloadPreview" title="Download preview">↓ EXPORT</button></div></div>
+          <div class="canvas-stage" id="canvasStage">
+            <div class="canvas-grid"></div><div class="garment-preview" id="garmentPreview">
+              <svg class="garment-svg" viewBox="0 0 440 470" aria-label="Apparel mockup">
+                <ellipse cx="220" cy="444" rx="145" ry="12" fill="#000" opacity=".18"/>
+                <path id="garmentShape" d="M151 42 L99 63 L28 150 L83 205 L121 166 L121 423 Q220 448 319 423 L319 166 L357 205 L412 150 L341 63 L289 42 Q270 82 220 82 Q170 82 151 42Z" fill="#e8e5de" stroke="#000" stroke-opacity=".12" stroke-width="2"/>
+                <path id="neckLine" d="M151 42 Q165 103 220 103 Q275 103 289 42" fill="none" stroke="#000" stroke-opacity=".16" stroke-width="5"/>
+                <path d="M121 166 L121 423 M319 166 L319 423" stroke="#000" stroke-opacity=".08" stroke-width="2" fill="none"/>
+                <g id="hoodGraphic" style="display:none"><path d="M169 49 Q220 -3 271 49 L259 103 Q220 126 181 103Z" fill="#000" opacity=".08"/><path d="M190 57 Q220 30 250 57" fill="none" stroke="#000" stroke-opacity=".15" stroke-width="3"/></g>
+              </svg>
+              <div class="print-boundary" id="printBoundary"><div id="designLayer"></div></div>
+            </div>
+            <div class="canvas-corner corner-tl">CAS / CUSTOM STUDIO</div><div class="canvas-corner corner-br">PREVIEW ONLY · NOT TO SCALE</div>
+          </div>
+          <div class="workspace-bottom"><span>✳ DRAG ELEMENTS TO POSITION</span><span>PRINT AREA GUIDE</span></div>
+        </div>
+      </div>
+      <div class="studio-disclaimer">Your preview is a visual guide. Final print colours and placement may vary slightly depending on garment and production method.</div>
+    </section>
+
+    <section class="how section-wrap" id="how">
+      <div class="how-heading"><p class="eyebrow">SIMPLE BY DESIGN</p><h2>IDEA TO <em>ICONIC.</em></h2><p>Three steps between your imagination and your new favourite piece.</p></div>
+      <div class="how-grid"><article><span class="how-number">01</span><div class="how-icon">◇</div><h3>CHOOSE YOUR CANVAS</h3><p>Start with a considered essential. Pick your fit, colour and size.</p></article><article><span class="how-number">02</span><div class="how-icon">✳</div><h3>MAKE IT YOURS</h3><p>Add your artwork, a phrase or a little detail that says everything.</p></article><article><span class="how-number">03</span><div class="how-icon">↗</div><h3>WEAR YOUR STORY</h3><p>Place your order and we'll prepare your one-of-one creation.</p></article></div>
+    </section>
+
+    <section class="quote-banner" id="journal"><p class="eyebrow">A NOTE FROM THE STUDIO</p><h2>DON'T FOLLOW<br>THE <em>UNIFORM.</em></h2><p>Make the uniform yours.</p><a href="#studio" class="button button-black">CREATE YOUR OWN <span>↗</span></a><div class="quote-mark">“</div></section>
+
+    <section class="newsletter section-wrap"><div><p class="eyebrow">THE CAS DISPATCH</p><h2>GOOD THINGS.<br><em>OCCASIONALLY.</em></h2><p>New drops, creative inspiration and studio updates. No noise.</p></div><form id="newsletterForm"><label for="newsletterEmail">YOUR EMAIL ADDRESS</label><div class="newsletter-field"><input type="email" id="newsletterEmail" required placeholder="name@email.com"><button type="submit">JOIN ↗</button></div><small>By subscribing, you agree to receive studio updates.</small></form></section>
+  </main>
+
+  <footer class="footer"><div class="footer-main"><a class="brand footer-brand" href="#top"><span class="brand-symbol">C<span>.</span></span><span class="brand-name">CUSTOM <small>APPAREL STUDIO</small></span></a><p>YOUR STYLE. YOUR DESIGN.<br>YOUR CREATION.</p><div class="footer-links"><a href="#shop">SHOP</a><a href="#studio">DESIGN STUDIO</a><a href="#story">OUR STORY</a><a href="mailto:hello@customapparel.studio">CONTACT</a></div></div><div class="footer-bottom"><span>© 2026 CUSTOM APPAREL STUDIO</span><span>MADE FOR ORIGINALS.</span><a href="#top">BACK TO TOP ↑</a></div></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag"><div class="drawer-header"><div><p class="eyebrow">YOUR SELECTION</p><h2>THE BAG <span id="drawerCount">(0)</span></h2></div><button class="close-button" id="cartClose" aria-label="Close cart">×</button></div><div class="cart-items" id="cartItems"><div class="empty-bag"><span>✳</span><p>Your next favourite piece<br>is waiting here.</p><a href="#shop" id="continueShopping">EXPLORE THE COLLECTION ↗</a></div></div><div class="drawer-footer"><div class="subtotal-line"><span>SUBTOTAL</span><strong id="subtotal">₹0</strong></div><p>Shipping and taxes calculated at checkout.</p><button class="button button-black full-button" id="checkoutBtn">CONTINUE TO CHECKOUT <span>↗</span></button><div class="secure-note">◇ SECURE CHECKOUT · MADE WITH CARE</div></div></aside>
+
+  <div class="modal-overlay" id="quickViewModal"><div class="quick-modal"><button class="close-button modal-x" data-close-modal>×</button><div id="quickViewContent"></div></div></div>
+  <div class="modal-overlay" id="checkoutModal"><div class="checkout-modal"><button class="close-button modal-x" id="checkoutClose">×</button><p class="eyebrow">ONE LAST THING</p><h2>LET'S MAKE IT<br><em>OFFICIAL.</em></h2><form id="checkoutForm"><div class="form-two"><label>FULL NAME<input name="name" required placeholder="Your name"></label><label>EMAIL ADDRESS<input type="email" name="email" required placeholder="you@email.com"></label></div><label>PHONE NUMBER<input name="phone" type="tel" required pattern="[0-9+() -]{8,18}" placeholder="+91 98765 43210"></label><label>DELIVERY ADDRESS<textarea name="address" rows="3" required placeholder="House, street, city, state, PIN"></textarea></label><div class="checkout-total"><span>ORDER TOTAL</span><strong id="checkoutTotal">₹0</strong></div><button class="button button-black full-button" type="submit">PLACE DEMO ORDER <span>↗</span></button><p class="form-note">Demo checkout only. Connect a secure backend and payment provider before accepting real payments.</p></form></div></div>
+  <div class="modal-overlay" id="sizeGuide"><div class="size-modal"><button class="close-button modal-x" data-close-modal>×</button><p class="eyebrow">FIND YOUR FIT</p><h2>SIZE GUIDE</h2><p>Measurements are garment measurements in centimetres. For a relaxed fit, consider sizing up.</p><table><thead><tr><th>SIZE</th><th>CHEST</th><th>LENGTH</th><th>SHOULDER</th></tr></thead><tbody><tr><td>S</td><td>102</td><td>68</td><td>48</td></tr><tr><td>M</td><td>108</td><td>71</td><td>51</td></tr><tr><td>L</td><td>114</td><td>74</td><td>54</td></tr><tr><td>XL</td><td>120</td><td>77</td><td>57</td></tr><tr><td>XXL</td><td>126</td><td>80</td><td>60</td></tr></tbody></table><small>Sample size guide. Confirm exact measurements with your garment supplier.</small></div></div>
+  <div class="toast" id="toast" role="status"></div><button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
